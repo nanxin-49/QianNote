@@ -1,0 +1,15 @@
+# Release artifacts and local test output
+*.exe
+*.zip
+*.bak
+*.tmp
+bin/
+obj/
+.vs/
+*.user
+*.suo
+
+# Local note data
+draft.md
+layout.txt
+Archive/
